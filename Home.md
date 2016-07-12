@@ -4,7 +4,7 @@ Welcome to the android_app wiki!
 
 1. [MainActivity](https://github.com/KurtisReid/android_app/wiki/MainActivity.java)
    * [ProcessJSON](https://github.com/KurtisReid/android_app/wiki/ProcessJSON)
-2. putJson
+2. [putJson](https://github.com/KurtisReid/android_app/wiki/putJson)
 3. moreInfoActivity
 4. SettingsActivity
    * AppCompatPreferenceActivity
