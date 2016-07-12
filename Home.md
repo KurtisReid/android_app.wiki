@@ -1,0 +1,34 @@
+Welcome to the android_app wiki!
+
+# Classes:
+
+1. MainActivity
+   * ProcessJSON
+2. putJson
+3. moreInfoActivity
+4. SettingsActivity
+   * AppCompatPreferenceActivity
+5. calender_and_location
+6. MapsActivity
+7. HTTPDataHandler
+8. MyLocationListener
+
+# Layouts:
+
+1. activity_calender_and_location.xml
+2. activity_main.xml
+3. activity_maps.xml
+4. activity_more_info.xml
+5. content_calender_and_location.xml
+6. list_item.xml
+
+# XML:
+
+* pref_data_sync.xml
+* pref_general.xml
+* pref_headers.xml
+* pref_location.xml
+* pref_notification.xml
+* pref_social_net.xml
+
+
