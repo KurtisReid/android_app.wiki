@@ -1,4 +1,5 @@
-# ProcessJSON <sub><sub>subclass of MainActivity</sub></sub>
+<sub>subclass of MainActivity</sub>
+
  <sub>private class ProcessJSON extends AsyncTask<String, Void, String></sub>
 
 
