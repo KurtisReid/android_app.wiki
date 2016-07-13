@@ -7,7 +7,7 @@ Welcome to the android_app wiki!
 2. [putJson](https://github.com/KurtisReid/android_app/wiki/putJson)
 3. [moreInfoActivity](https://github.com/KurtisReid/android_app/wiki/moreInfoActivity)
 4. [SettingsActivity](https://github.com/KurtisReid/android_app/wiki/SettingsActivity)
-   * AppCompatPreferenceActivity
+   * [AppCompatPreferenceActivity](https://github.com/KurtisReid/android_app/blob/master/app/src/main/java/com/example/kreid/parsejsonblogspot/AppCompatPreferenceActivity.java)
 5. calender_and_location
 6. MapsActivity
 7. HTTPDataHandler
