@@ -14,49 +14,31 @@ XML :
 * [pref_social_net.xml](https://github.com/KurtisReid/android_app/blob/master/app/src/main/res/xml/pref_social_net.xml)
 * [pref_data_sync.xml](https://github.com/KurtisReid/android_app/blob/master/app/src/main/res/xml/pref_data_sync.xml)
 
+## Summary
+* Displays a list of settings
+   * location
+   * calender
+   *social networks
+* provides access to settings
 
 ## Prerequisites: 
-* API and mongoDB server are running.
-* System able to access network
+* Location services permission granted
+* calendar access granted
 
 ## Postreq:
-* Recommendations are displayed
+* User can modify settings
 
-## Methods
-
+## Sub classes
+GeneralPreferenceFragment
+DataSyncPreferenceFragment
+NotificationPreferenceFragment
+SocialPreferenceFragment
+locationPreferenceFragment
 
 ### onCreate
 Type | Name | Description 
 ---- | ---- | -----------
 
-
-Impliments contactList as a new ArrayList. Impliments the buttons.
-
-Calls ProcessJSON with urlString as a parameter.
-
-
-Displays information stored in contactList as a list. Listenes for list item(myList) to be clicked.
-If myList is clicked, data put into intent and sent to [moreInfoActivity](null).
-
-If settings button is clicked, SettingsActivity is started.
-
-If loc_cal button is clicked, calender_and_location is started.
-
-
-## Variables
-
-### Global
-Type | Name | Description 
----- | ---- | -----------
-String | urlString | string specifying url
-String | TAG_type | Tag for type in json file
-String | TAG_effect_on_distance | Tag for effect_on_distance in json file
-String | TAG_title | Tag for title in json file
-String | TAG_when | Tag for when in json file
-String | TAG_institution | Tag for institution in json file
-String | TAG_where | Tag for where in json file
-String | TAG_contributes | Tag for contributes in json file
-ArrayList | contactList | object that data from json file is stored into
 
 
 
