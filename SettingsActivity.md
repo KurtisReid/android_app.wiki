@@ -35,16 +35,9 @@ XML :
 * SocialPreferenceFragment
 * locationPreferenceFragment
 
-### onCreate
-Type | Name | Description 
----- | ---- | -----------
-
-
-
-
 
 ## Future changes:
-- [ ] Check for LFST id
-- [ ] New user interface
-- [ ] integrate settings
+- [ ] implement location services
+- [ ] implement calendar
+
 
