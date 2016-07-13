@@ -15,6 +15,9 @@ XML : [activity_main.xml](https://github.com/KurtisReid/android_app/blob/master/
 ## Postreq:
 * Recommendations are displayed
 
+# Sub-classes
+* [ProcessJSON](https://github.com/KurtisReid/android_app/wiki/ProcessJSON)
+
 ## Methods
 
 
