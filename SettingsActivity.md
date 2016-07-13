@@ -29,11 +29,11 @@ XML :
 * User can modify settings
 
 ## Sub classes
-GeneralPreferenceFragment
-DataSyncPreferenceFragment
-NotificationPreferenceFragment
-SocialPreferenceFragment
-locationPreferenceFragment
+* GeneralPreferenceFragment
+* DataSyncPreferenceFragment
+* NotificationPreferenceFragment
+* SocialPreferenceFragment
+* locationPreferenceFragment
 
 ### onCreate
 Type | Name | Description 
