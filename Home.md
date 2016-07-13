@@ -9,7 +9,7 @@ Welcome to the android_app wiki!
 4. [SettingsActivity](https://github.com/KurtisReid/android_app/wiki/SettingsActivity)
    * [AppCompatPreferenceActivity](https://github.com/KurtisReid/android_app/blob/master/app/src/main/java/com/example/kreid/parsejsonblogspot/AppCompatPreferenceActivity.java)
 5. [calender_and_location](https://github.com/KurtisReid/android_app/wiki/calender_and_location)
-6. MapsActivity
+6. [MapsActivity](https://github.com/KurtisReid/android_app/wiki/MapsActivity)
 7. HTTPDataHandler
 8. MyLocationListener
 
