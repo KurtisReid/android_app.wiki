@@ -11,24 +11,7 @@ Welcome to the android_app wiki!
 5. [calender_and_location](https://github.com/KurtisReid/android_app/wiki/calender_and_location)
 6. [MapsActivity](https://github.com/KurtisReid/android_app/wiki/MapsActivity)
 7. [HTTPDataHandler](https://github.com/KurtisReid/android_app/wiki/HTTPDataHandler)
-8. MyLocationListener
+8. ~~MyLocationListener~~(not in use)
 
-# Layouts:
-
-1. activity_calender_and_location.xml
-2. activity_main.xml
-3. activity_maps.xml
-4. activity_more_info.xml
-5. content_calender_and_location.xml
-6. list_item.xml
-
-# XML:
-
-* pref_data_sync.xml
-* pref_general.xml
-* pref_headers.xml
-* pref_location.xml
-* pref_notification.xml
-* pref_social_net.xml
 
 
